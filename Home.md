@@ -5,7 +5,10 @@
 1. 更新:luaide 个人开发者开发 持续更新  
 1. 是否开源:开源 (2017年3月28日将上传github)  
 1. 平台支持:win,mac  
- 
+
+#2017/五月暂停所有bug 和功能的维护  专心做第二版代码提示 2017/六月恢复正常
+
+
 # 捐献      
 如果你想支持LuaIde 的开发 可以通过微信 扫下面的二维码进行支持
 ![IDE](https://coding.net/u/k0204/p/imgres/git/raw/master/money.png)
